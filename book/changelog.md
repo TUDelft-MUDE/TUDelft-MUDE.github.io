@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02: v2026.41.0.pre-release
+- Added workshop assignment links in content overview week 2.4
+
 ## 2026-11-30: v2026.40.0.pre-release
 - Added collegerama video link for week 2.4
 
