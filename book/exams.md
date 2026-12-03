@@ -24,21 +24,21 @@ The formula sheet for the Q1 2026 exam is provided [here](https://github.com/TUD
 
 ## 2024-2025 exams
 
-- 2024-2025 Q1 exam: [`.pdf` as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/24_Q1.pdf) and [`.pdf` including answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/24_Q1_answers.pdf)
-- 2024-2025 Q1 resit: [`.pdf` as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q1_R.pdf) and [`.pdf` including answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q1_R_answers.pdf)
-- 2024-2025 Q2 exam: [`.pdf` as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q2.pdf) and [`.pdf` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/24_Q2.pdf)
-- 2024-2025 Q2 resit: [`.pdf` as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q2_R.pdf) and [`.pdf` including answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024_Exam_Q2_R_answers.pdf)
+- 2024-2025 Q1 exam: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/24_Q1.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/24_Q1_answers.pdf)
+- 2024-2025 Q1 resit: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q1_R.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q1_R_answers.pdf)
+- 2024-2025 Q2 exam: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q2.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/24_Q2_solution.pdf)
+- 2024-2025 Q2 resit: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024-2025_Q2_R.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/2024_Exam_Q2_R_answers.pdf)
 
 ## 2023-2024 exams
 
-- 2023-2024 Q1 exam: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q1.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q1.html)
-- 2023-2024 Q1 resit: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q1_resit.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q1_resit.html)
-- 2023-2024 Q2 exam: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q2.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q2.html)
-- 2023-2024 Q2 resit: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q2_resit.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/23_Q2_resit.html)
+- 2023-2024 Q1 exam: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q1.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q1_solution.pdf)
+- 2023-2024 Q1 resit: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q1_resit.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q1_resit_solution.pdf)
+- 2023-2024 Q2 exam: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q2.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q2_solution.pdf)
+- 2023-2024 Q2 resit: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q2_resit.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/23_Q2_resit_solution.pdf)
 
 ## 2022-2023 exams
 
-- 2022-2023 Q1 exam: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q1.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q1.html)
-- 2022-2023 Q1 resit: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q1_resit.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q1_resit.html)
-- 2022-2023 Q2 exam: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q2.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q2.html)
-- 2022-2023 Q2 resit: [`.pdf` as provided during exam](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q2_resit.pdf) and [`.html` including answers](https://archive.mude.citg.tudelft.nl/2024/files/Exams/22_Q2_resit.html)
+- 2022-2023 Q1 exam: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q1.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q1_solution.pdf)
+- 2022-2023 Q1 resit: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q1_resit.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q1_resit_solution.pdf)
+- 2022-2023 Q2 exam: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q2.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q2_solution.pdf)
+- 2022-2023 Q2 resit: [questions as provided during exam](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q2_resit.pdf) and [questions and answers](https://github.com/TUDelft-MUDE/source-files/raw/main/file/22_Q2_resit_solution.pdf)
