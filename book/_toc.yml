@@ -91,36 +91,23 @@ parts:
     - file: archive/2024.md
       sections:
       - file: archive/2024/overview.md
-      - url: https://archive.mude.citg.tudelft.nl/2024/
-        title: Homepage
-      - url: https://archive.mude.citg.tudelft.nl/2024/book
+      - url: https://mude.citg.tudelft.nl/book/2024/intro.html
         title: Book
-      - url: https://archive.mude.citg.tudelft.nl/2024/files
+      - url: https://mude.citg.tudelft.nl/2024-files/
         title: Files
       - url: https://github.com/mude-2024
         title: Assignment submissions (GitHub login required)
       - url: https://gitlab.tudelft.nl/mude/2024-files
         title: Source files assignments
-      - url: https://gitlab.tudelft.nl/mude/book
+      - url: https://github.com/TUDelft-MUDE/book/tree/2024
         title: Source files book
       - url: https://answers.citg.tudelft.nl/
         title: Answers (TU Delft login required)
     - file: archive/2023.md
       sections:
-      - url: https://archive.mude.citg.tudelft.nl/2023/overview/
-        title: Content overview
-      - url: https://archive.mude.citg.tudelft.nl/2023/
-        title: Homepage
-      - url: https://archive.mude.citg.tudelft.nl/2023/book
-        title: Book
-      - url: https://archive.mude.citg.tudelft.nl/2023/files
-        title: Files
       - url: https://gitlab.tudelft.nl/mude-2023-24-q1/
         title: Student work (TU Delft login required)
     - file: archive/2022.md
-      sections:
-      - url: https://archive.mude.citg.tudelft.nl/2022
-        title: Archive 2022 (TU Delft login required)
     - file: exams.md
   - caption: How to teach or copy MUDE
     chapters:
