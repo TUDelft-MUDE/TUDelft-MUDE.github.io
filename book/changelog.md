@@ -2,7 +2,6 @@
 
 ## 2026-12-04: v2026.42.0.pre-release
 - Added overview page for week 2.5
-- Updated links for content overview week 2.5
 - Added group assignment link for week 2.4 + solution in the week overview
 
 ## 2026-12-02: v2026.41.0.pre-release
