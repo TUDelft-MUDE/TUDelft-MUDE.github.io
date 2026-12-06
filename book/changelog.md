@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-06: v2026.43.0.pre-release
+- Added lecture slides part 2 for week 2.5
+
 ## 2026-12-04: v2026.42.0.pre-release
 - Added overview page for week 2.5
 - Added group assignment link for week 2.4 + solution in the week overview
