@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-08: v2026.44.0.pre-release
+- Added collegerama video link for week 2.5
+
 ## 2026-12-06: v2026.43.0.pre-release
 - Added lecture slides part 2 for week 2.5
 
